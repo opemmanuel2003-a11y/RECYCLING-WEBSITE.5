@@ -1,0 +1,48 @@
+*{
+    border: 0;
+    box-sizing:0;
+}
+
+.m-2 .a{
+    border-radius: 5px;
+    box-shadow: 0 0px 5px rgb(0, 0, 0);
+    margin: 20px auto;
+    border: 0;
+}
+.headerp-5 , .a{
+    box-shadow: 0 2px 5px rgb(0, 0, 0.1);
+    margin: 20px auto;
+    border: 0;
+}
+.headerm-3p-5,a{
+     box-shadow: 0 2px 5px rgb(0, 0, 0.1);
+    margin: 20px auto;
+    border: 0;
+}
+.btn btn m-3 p-2,.input{
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgb(0, 0, 0);
+    margin: 20px auto;
+    border:0;
+    box-sizing: border-box;
+    background: transparent;
+    padding: 10px;
+
+}
+.input,.btn {
+    box-shadow: 0 1px 3px rgb(0, 0, 0);
+    border:0;
+     margin: 20px auto;
+}
+button{
+     box-shadow: 0 1px 3px rgb(0, 0, 0);
+    border:0;
+}
+ a{
+    border: 0;
+    box-shadow: none;
+    border-radius: 0;
+ }
+.banner, .h1 p{
+    border-radius: 25px;
+}
